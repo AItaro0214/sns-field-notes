@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-21",
   "sectors": [
     {
       "id": "retail",
@@ -144,7 +144,14 @@
       "name": "ウェブプラットフォーム",
       "scope": "プラットフォーム事業者、SaaS、マッチングサービス",
       "watchPoints": "プラットフォーム同士の連携・統合、決済やIDの連携、大手によるスタートアップ買収",
-      "entries": []
+      "entries": [
+        {
+          "date": "2026-12-15",
+          "title": "「ネット流行語100」2026年間大賞は『超かぐや姫！』に決定月見ヤチヨ（CV：早見沙織）からの受賞コメントも公開 |  商品・サービストピックス | KADOKAWAグループ ポータルサイト",
+          "sourceUrl": "https://group.kadokawa.co.jp/information/promotional_topics/article-16399.html",
+          "sourceName": "group.kadokawa.co.jp"
+        }
+      ]
     }
   ]
 }
